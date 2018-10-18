@@ -46,3 +46,7 @@ The web service was created using Java Spring boot. The desktop client app was c
 
 I made my own SQL-like query language which is defined in EBNF. A Lexer and Parser were generated using ANTLR 4. You can find more about it [here](https://github.com/JurajDoncevic/hdbs/wiki/Global-SQL).
 
+The library takes care of things like:
+* query parsing and execution
+* query, schema and data translation 
+* global query optimization
