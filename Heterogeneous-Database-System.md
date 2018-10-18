@@ -54,3 +54,7 @@ The _library_ takes care of things like:
 The _web service_ represents a possible real-world use-case of the library. The web service uses RESTful principles, but itself doesn't completely follow REST guidelines due to certain specifics of the system.
 
 The _desktop client application_ represents a more human-user-friendly environment. It 'az all tha shiny gitz 'ummies like: a display of the global schema, a text area to enter queries, a table to see query results, a list of connections and a list of global relationships.
+
+![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/client1.png)
+
+![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/client2.png)
