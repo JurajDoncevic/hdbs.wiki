@@ -3,7 +3,7 @@ I just wanted to end my over-extended stay at University with a bang. You know, 
 
 Anyhow...
 
-This project was made as a part of my Master's degree thesis. The thesis topic was *A heterogeneous database system*.
+This project was made as a part of my Master's degree thesis. The thesis topic was *Heterogeneous database system*.
 The idea of the thesis was to research the techniques and technologies which are (and could be) involved in developing such a system. 
 
 The result of my research was a theoretical system architecture which I was supposed to follow in order to build a working prototype.
