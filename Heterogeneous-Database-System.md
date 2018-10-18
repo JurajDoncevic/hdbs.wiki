@@ -32,3 +32,6 @@ To be precise about how my system should (and does) look like, here is a picture
 The system supports **MySQL** and **PostgreSQL** databases.
 
 # How now, brown cow?
+... was the exact same thing I asked myself when I signed my thesis forms. I was in for it now!
+
+First off - the programming language. I used Java because of its portability and ability to build a full stack system if needed (library, web service, desktop app). Above all needs, I used Java because of the [Apache MetaModel library](http://metamodel.apache.org/) that was really convenient for extracting database metadata.
