@@ -13,7 +13,7 @@ The result of my research was a theoretical system architecture that I was suppo
 
 ![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/hdbs_general.png)
 
-I layman's terms - I'm trying to trick you into thinking that you are working on a single (suspiciously large) database. In doing this I have to make sure that the local databases and their local users don't notice anything awry.
+In layman's terms - I'm trying to trick you into thinking that you are working on a single (suspiciously large) database. I also have to make sure that the local databases and their local users don't notice anything looking awry.
 
 If we are going to go all scientific on this - the system I developed is a **Centralized Heterogeneous Multi-Database System**. These kinds of systems fall into a few categories according to their distribution of access points, autonomy of local systems and heterogeneity of local systems. This is presented in the table below:
 
