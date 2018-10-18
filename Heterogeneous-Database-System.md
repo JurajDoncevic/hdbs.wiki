@@ -44,5 +44,5 @@ The system consists of three parts: a [library](https://github.com/JurajDoncevic
 
 The web service was created using Java Spring boot. The desktop client app was created using JavaFX and a bit of Swing. The metadata database is a SQLite database. 
 
-I made my own SQL-like query language which is defined in EBNF. A Lexer and Parser were generated using ANTLR 4.
+I made my own SQL-like query language which is defined in EBNF. A Lexer and Parser were generated using ANTLR 4. You can find more about it [here](https://github.com/JurajDoncevic/hdbs/wiki/Global-SQL).
 
