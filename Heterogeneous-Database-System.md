@@ -1,28 +1,34 @@
 # Why?
 I just wanted to end my over-extended stay at University with a bang. You know, something to tell the kids about.
+
 Anyhow...
+
 This project was made as a part of my Master's degree thesis. The thesis topic was *A heterogeneous database system*.
 The idea of the thesis was to research the techniques and technologies that are (and can be) involved in developing such a system. 
+
 The result of my research was a theoretical system architecture that I was supposed to follow in order to build a working prototype.
 
 # A what now?
-A heterogeneous database system is a database system that is tasked with integrating and homogenizing two or more database systems of different vendors (MySQL, PostgreSQL, DB2, MSSQL, etc.). It acts as an intermediary layer between a user application and a set of databases. This application sees the whole database set as a homogeneous whole (it can't tell whether a table is coming from a MySQL or PostgreSQL database).
+*A heterogeneous database system* is a database system that is tasked with integrating and homogenizing two or more database systems of different vendors (MySQL, PostgreSQL, DB2, MSSQL, etc.). It acts as an intermediary layer between a user application and a set of databases. This application sees the whole database set as a homogeneous whole (it can't tell whether a table is coming from a MySQL or PostgreSQL database).
 
 ![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/hdbs_general.png)
 
 I layman's terms - I'm trying to trick you into thinking that you are working on a single (suspiciously large) database. In doing this I have to make sure that the local databases and their local users don't notice anything awry.
 
-If we are going to go all scientific on this - the system I developed is a **Centralized Heterogeneous Multi-Database System**. These kinds of systems fall into a few categories according to their distribution of access points, autonomy of local systems and heterogenity of local systems. This is presented in the table below:
+If we are going to go all scientific on this - the system I developed is a **Centralized Heterogeneous Multi-Database System**. These kinds of systems fall into a few categories according to their distribution of access points, autonomy of local systems and heterogeneity of local systems. This is presented in the table below:
 
 
-| Heterogenity of local systems | Distribution of access points | Autonomy of local systems |
+| Heterogeneity of local systems | Distribution of access points | Autonomy of local systems |
 |-------------------------------|-------------------------------|---------------------------|
 | Homogeneous                   | Centralized                   | Multi-Database            |
 | Heterogeneous                 | Distributed                   | Federated                 |
 
-And of course, theoretically you can mix up these categories.
+And of course, theoretically, you can mix up these categories to get that special flavor you need.
 
 To be precise about how my system should (and does) look like, here is a picture:
 
+![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/hdbs_specific.png)
+
+The system supports **MySQL** and **PostgreSQL** databases.
 
 # How now, brown cow?
