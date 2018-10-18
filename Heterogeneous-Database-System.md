@@ -34,7 +34,7 @@ The system supports **MySQL** and **PostgreSQL** databases.
 # How now, brown cow?
 ... was the exact same thing I asked myself when I signed my thesis forms. I was in for it now!
 
-First off - the programming language. I used Java because of its portability and ability to build a full stack system if needed (library, web service, desktop app). Above all needs, I used Java because of the [Apache MetaModel library](http://metamodel.apache.org/) which was really convenient for extracting database metadata.
+First off - the programming language. I used _Java_ because of its portability and ability to build a full stack system if needed (library, web service, desktop app). Above all needs, I used Java because of the [Apache MetaModel library](http://metamodel.apache.org/) which was really convenient for extracting database metadata.
 
 I also used [Apache JEXL3](http://commons.apache.org/proper/commons-jexl/), [JGraphT](https://jgrapht.org/), [ANTLR 4](http://www.antlr.org/) and [Mindfusion's JDiagram for Swing](https://www.mindfusion.eu/java-diagram.html)
 
@@ -42,7 +42,7 @@ The system consists of three parts: a [library](https://github.com/JurajDoncevic
 
 ![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/hdbs_detailed.png)
 
-The web service was created using Java Spring boot. The desktop client app was created using JavaFX and a bit of Swing. The metadata database is a SQLite database. 
+The web service was created using _Java Spring Boot_. The desktop client app was created using JavaFX and a bit of Swing. The metadata database is a SQLite database. 
 
 I made my own SQL-like query language which is defined in EBNF. A Lexer and Parser were generated using ANTLR 4. You can find more about it [here](https://github.com/JurajDoncevic/hdbs/wiki/Global-SQL).
 
