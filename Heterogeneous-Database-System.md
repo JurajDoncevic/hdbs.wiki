@@ -6,9 +6,16 @@ The result of my research was a theoretical system architecture that I was suppo
 # A what now?
 A heterogeneous database system is a database system that is tasked with integrating and homogenizing two or more database systems of different vendors (MySQL, PostgreSQL, DB2, MSSQL, etc.). It acts as an intermediary layer between a user application and a set of databases. This application sees the whole database set as a homogeneous whole (it can't tell whether a table is coming from a MySQL or PostgreSQL database).
 
+![](https://github.com/JurajDoncevic/hdbs/blob/master/wiki/hdbs_general.png)
+
+I layman's terms - I'm trying to trick you into thinking that you are working on a single (suspiciously large) database. In doing this I have to make sure that the local databases and their local users don't notice anything awry.
+
+If we are going to go all scientific on this - the system I developed is a **Centralized Heterogeneous Multi-Database System**. These kinds of systems fall into a few categories according to their distribution of access points, autonomy of local systems and heterogenity of local systems. This is presented in the table below:
 
 
-I layman's terms - I'm trying to trick you into thinking that you are work on a single (suspiciously large) database. 
+| Heterogenity of local systems | Distribution of access points | Autonomy of local systems |
+|-------------------------------|-------------------------------|---------------------------|
+| Homogeneous                   | Centralized                   | Multi-Database            |
+| Heterogeneous                 | Distributed                   | Federated                 |
 
 # How?
- 
