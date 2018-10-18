@@ -34,4 +34,8 @@ The system supports **MySQL** and **PostgreSQL** databases.
 # How now, brown cow?
 ... was the exact same thing I asked myself when I signed my thesis forms. I was in for it now!
 
-First off - the programming language. I used Java because of its portability and ability to build a full stack system if needed (library, web service, desktop app). Above all needs, I used Java because of the [Apache MetaModel library](http://metamodel.apache.org/) that was really convenient for extracting database metadata.
+First off - the programming language. I used Java because of its portability and ability to build a full stack system if needed (library, web service, desktop app). Above all needs, I used Java because of the [Apache MetaModel library](http://metamodel.apache.org/) which was really convenient for extracting database metadata.
+
+The system consists of three parts: a [library](https://github.com/JurajDoncevic/hdbs/tree/master/hdbs), a [web service](https://github.com/JurajDoncevic/hdbs/tree/master/hdbsWebAPI) and a [desktop app](https://github.com/JurajDoncevic/hdbs/tree/master/hdbsClient).
+
+I also used [Apache JEXL3](http://commons.apache.org/proper/commons-jexl/), [JGraphT](https://jgrapht.org/), [ANTLR 4](http://www.antlr.org/) and [Mindfusion's JDiagram for Swing](https://www.mindfusion.eu/java-diagram.html)
