@@ -46,7 +46,11 @@ The web service was created using Java Spring boot. The desktop client app was c
 
 I made my own SQL-like query language which is defined in EBNF. A Lexer and Parser were generated using ANTLR 4. You can find more about it [here](https://github.com/JurajDoncevic/hdbs/wiki/Global-SQL).
 
-The library takes care of things like:
+The _library_ takes care of things like:
 * query parsing and execution
 * query, schema and data translation 
 * global query optimization
+
+The _web service_ represents a possible real-world use-case of the library. The web service uses RESTful principles, but itself doesn't completely follow REST guidelines due to certain specifics of the system.
+
+The desktop client application represents a more human-user-friendly environment. It 'az all tha shiny gitz 'ummies like: a display of the global schema, a text area to enter queries, a table to see query results, a list of connections and a list of global relationships.
