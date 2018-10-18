@@ -1,4 +1,6 @@
 # Why?
+I just wanted to end my over-extended stay at University with a bang. You know, something to tell the kids about.
+Anyhow...
 This project was made as a part of my Master's degree thesis. The thesis topic was *A heterogeneous database system*.
 The idea of the thesis was to research the techniques and technologies that are (and can be) involved in developing such a system. 
 The result of my research was a theoretical system architecture that I was supposed to follow in order to build a working prototype.
@@ -18,4 +20,9 @@ If we are going to go all scientific on this - the system I developed is a **Cen
 | Homogeneous                   | Centralized                   | Multi-Database            |
 | Heterogeneous                 | Distributed                   | Federated                 |
 
-# How?
+And of course, theoretically you can mix up these categories.
+
+To be precise about how my system should (and does) look like, here is a picture:
+
+
+# How now, brown cow?
